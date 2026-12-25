@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/assafdori.com.ico",
     "slug": "assafdori-com",
     "status": "up",
-    "uptime": "66.56%",
+    "uptime": "66.59%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "82.26%",
-    "time": 142,
-    "timeDay": 117,
-    "timeWeek": 133,
+    "uptimeYear": "82.53%",
+    "time": 141,
+    "timeDay": 219,
+    "timeWeek": 142,
     "timeMonth": 152,
     "timeYear": 141,
     "dailyMinutesDown": {
@@ -79,7 +79,6 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
       "2026-04-20": 82
     }
   }
